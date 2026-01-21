@@ -40,9 +40,9 @@ This project was conducted as part of the **Software Testing & Quality Assurance
 ## 👥 Group Members
 | Name | Registration No | Role |
 |-----|-----------------|------|
-| **Tania Mansoor** | UL-BSITM-A-23-37 | Manual & Automation Testing |
-| **Maniha Ayoub** | UL-BSITM-A-23-57 | Documentation & Reporting |
-| **Maniha Meeral** | UL-BSITM-A-23-27 | API Testing & Defect Tracking |
+| **Tania Mansoor** | UL-BSITM-A-23-27 | Manual & Automation Testing |
+| **Maniha Ayoub** | UL-BSITM-A-23-37 | Documentation & Reporting |
+| **Maniha Meeral** | UL-BSITM-A-23-57 | API Testing & Defect Tracking |
 
 ---
 
@@ -59,3 +59,4 @@ This project was conducted as part of the **Software Testing & Quality Assurance
 This project successfully achieved its testing objectives and significantly improved our understanding of **real-world QA processes**. It enhanced our skills in **manual testing, automation, API testing, defect management**, and professional QA documentation.
 
 ---
+
